@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <div class="header">
+        <h1>📋 Task Management Dashboard</h1>
+        <p>Organize your daily tasks efficiently</p>
+    </div>
+
+    <div class="task-form">
+
+        <input type="text"
+               id="taskInput"
+               placeholder="Enter a task">
+
+        <select id="category">
+            <option>Personal</option>
+            <option>Work</option>
+            <option>Study</option>
+            <option>Health</option>
+            <option>Shopping</option>
+        </select>
+
+        <button onclick="addTask()">
+            Add Task
+        </button>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Tasks</h3>
+            <span id="total">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Completed</h3>
+            <span id="completed">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Pending</h3>
+            <span id="pending">0</span>
+        </div>
+
+    </div>
+
+    <div class="filters">
+        <button onclick="showTasks('all')">All</button>
+        <button onclick="showTasks('active')">Active</button>
+        <button onclick="showTasks('completed')">Completed</button>
+    </div>
+
+    <div id="taskContainer"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
